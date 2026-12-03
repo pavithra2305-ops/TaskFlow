@@ -1,0 +1,30 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Java / Maven
+backend/target/
+*.class
+
+# Secrets
+.env
+.env.*
+!.env.example
+login.json
+reset.json
+application-local.properties
+application-dev.properties
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+backend/src/main/resources/application.properties

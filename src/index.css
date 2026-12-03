@@ -1,0 +1,129 @@
+
+@import "tailwindcss";
+
+
+
+/* Consistent form controls */
+input,
+select,
+textarea {
+  max-width: 100%;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgb(59 130 246 / 12%);
+}
+
+/* Consistent buttons */
+button {
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Table readability */
+th {
+  white-space: nowrap;
+}
+
+td {
+  vertical-align: middle;
+}
+
+/* Smooth dashboard experience */
+section,
+aside {
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+
+/* Global responsive layout */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+/* Mobile and tablet layout */
+@media (max-width: 768px) {
+  #root > div {
+    flex-direction: column;
+  }
+
+  #root > div > aside {
+    width: 100%;
+    padding: 16px;
+  }
+
+  #root > div > aside h1 {
+    margin-bottom: 16px;
+  }
+
+  #root > div > aside nav {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  #root > div > aside nav button {
+    width: auto;
+    min-width: max-content;
+    white-space: nowrap;
+  }
+
+  #root > div > aside > div {
+    margin-top: 12px;
+  }
+
+  #root > div > main {
+    width: 100%;
+    padding: 16px;
+  }
+
+  table {
+    min-width: 700px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  #root > div > main {
+    padding: 12px;
+  }
+
+  #root > div > main header h2 {
+    font-size: 24px;
+  }
+
+  #root > div > main section {
+    padding: 16px;
+  }
+
+  button {
+    max-width: 100%;
+  }
+}
